@@ -27,8 +27,8 @@ export default function Impact() {
 
         {/* the big number */}
         <div data-reveal className="mt-6 grid items-center gap-5 border-b border-line pb-6 md:mt-8 md:grid-cols-[auto_minmax(0,420px)] md:justify-start md:gap-[clamp(40px,6vw,96px)]">
-          <div className="font-display text-[28vw] leading-[0.88] tracking-[-0.02em] md:text-[clamp(80px,7.5vw,120px)]" aria-label="8 months">
-            8
+          <div className="font-display text-[28vw] leading-[0.88] tracking-[-0.02em] md:text-[clamp(80px,7.5vw,120px)]" aria-label="13 months">
+            13
             <sup className="ml-[0.08em] align-[0.4em] text-[0.32em] text-ember">mo</sup>
           </div>
           <div className="">
@@ -38,7 +38,7 @@ export default function Impact() {
               To full stack.
             </h3>
             <p className="mt-4 text-[13px] leading-[1.75] text-[#c2b7a8]">
-              Two promotions in eight months at SeloraX.
+              Three promotions in thirteen months at SeloraX.
               <br />
               Real responsibility, shipped one feature at a time.
             </p>
@@ -127,7 +127,7 @@ export default function Impact() {
             </p>
           </div>
           {[
-            { to: 24, label: 'Public GitHub repositories' },
+            { to: 31, label: 'Public GitHub repositories' },
             { to: 60, label: 'Stars across my projects' },
           ].map((s, i) => (
             <div key={s.label} data-reveal>
@@ -144,7 +144,7 @@ export default function Impact() {
           <a href={site.github} target="_blank" rel="noreferrer" className="underline">
             github.com/maruf-ahamed-fardin
           </a>
-          , October 2026. Company work at SeloraX lives in private repositories.
+          , December 2026. Company work at SeloraX lives in private repositories.
         </p>
       </div>
     </section>

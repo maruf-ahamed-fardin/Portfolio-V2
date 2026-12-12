@@ -70,17 +70,17 @@ export const seo = {
   description:
     'Maruf Ahamed Fardin is a Full Stack Developer at SeloraX in Dhaka, Bangladesh, building production web apps with React, Next.js, TypeScript, Prisma and PostgreSQL, plus LLM, RAG and AI features.',
   summary:
-    'Maruf Ahamed Fardin is a Junior Full Stack Developer at SeloraX (Dhaka, Bangladesh) and a Computer Science & Engineering student at Uttara University. He joined SeloraX in November 2025 as a Frontend Developer Apprentice, became a Web Developer Intern in January 2026 and a Junior Full Stack Developer in July 2026. He builds full-stack products with React, Next.js, TypeScript, Tailwind CSS, Node.js, Prisma, Drizzle, PostgreSQL and MySQL, and AI features with the Claude API, RAG and pgvector.',
+    'Maruf Ahamed Fardin is a Full Stack Developer at SeloraX (Dhaka, Bangladesh) and a Computer Science & Engineering student at Uttara University. He joined SeloraX in November 2025 as a Frontend Developer Apprentice, became a Web Developer Intern in January 2026, a Frontend Developer in May 2026 and a Full Stack Developer in December 2026. He builds full-stack products with React, Next.js, TypeScript, Tailwind CSS, Node.js, Prisma, Drizzle, PostgreSQL and MySQL, and AI features with the Claude API, RAG and pgvector.',
   alternateNames: ['Maruf Fardin', 'Maruf Ahamed', 'maruf-ahamed-fardin', 'MAF'],
-  jobTitle: 'Junior Full Stack Developer',
+  jobTitle: 'Full Stack Developer',
   employer: { name: 'SeloraX', url: 'https://selorax.io' },
   education: { name: 'Uttara University', degree: 'BSc in Computer Science & Engineering', start: '2024' },
   locality: 'Dhaka',
   country: 'BD',
   skills: [
-    'React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'shadcn/ui', 'Node.js', 'Express', 'Prisma', 'Drizzle ORM',
+    'React', 'Next.js', 'React Native', 'Expo', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'shadcn/ui', 'Node.js', 'Express', 'Prisma', 'Drizzle ORM',
     'PostgreSQL', 'MySQL', 'MongoDB', 'Auth.js', 'Zod', 'REST APIs', 'Claude API', 'Large Language Models', 'RAG', 'pgvector',
-    'Python', 'scikit-learn', 'Progressive Web Apps', 'Figma to code', 'Full Stack Development',
+    'Python', 'scikit-learn', 'Tauri', 'Voice AI', 'Progressive Web Apps', 'Figma to code', 'Full Stack Development',
   ],
   keywords: [
     'Maruf Ahamed Fardin', 'Maruf Fardin', 'Maruf Ahamed Fardin portfolio', 'Maruf Ahamed Fardin developer',
@@ -97,8 +97,8 @@ export const nav: Link[] = [
 ];
 
 export const heroStats = [
-  { value: '2', suffix: '×', label: 'promotions at SeloraX in just 8 months' },
-  { value: '24', suffix: '+', label: 'public repositories on GitHub' },
+  { value: '3', suffix: '×', label: 'promotions at SeloraX in just 13 months' },
+  { value: '31', suffix: '+', label: 'public repositories on GitHub' },
   { value: '12', suffix: '+', label: 'products shipped & deployed' },
 ];
 
@@ -168,20 +168,41 @@ export const featured: Featured[] = [
 export const moreWork = [
   {
     no: '04',
+    kind: 'Offline office suite · React Native',
+    title: 'Folio',
+    badge: 'Mobile',
+    href: 'https://github.com/maruf-ahamed-fardin/my-office',
+  },
+  {
+    no: '05',
+    kind: 'Voice-first AI desktop companion',
+    title: 'Maya',
+    badge: 'Desktop',
+    href: 'https://github.com/maruf-ahamed-fardin/Maya',
+  },
+  {
+    no: '06',
+    kind: 'Tasks, focus timer & analytics',
+    title: 'TaskFlow Pro',
+    badge: 'Expo',
+    href: 'https://github.com/maruf-ahamed-fardin/ToDo',
+  },
+  {
+    no: '07',
     kind: 'AI customer assistant',
     title: 'Alora',
     badge: 'RAG',
     href: 'https://github.com/maruf-ahamed-fardin/Alora',
   },
   {
-    no: '05',
+    no: '08',
     kind: 'Mess & hostel management',
     title: 'MessHub',
     badge: 'PWA',
     href: 'https://github.com/maruf-ahamed-fardin/MessHub',
   },
   {
-    no: '06',
+    no: '09',
     kind: 'Machine learning',
     title: 'Cricket Predictor Pro',
     badge: 'ML',
@@ -195,7 +216,7 @@ export const disciplines: Discipline[] = [
     kind: 'Frontend engineering',
     title: 'Build with intention.',
     body: 'I connect what users need with what the interface can do. From the first Figma frame to the component people click.',
-    stack: 'React · Next.js · TypeScript · Tailwind CSS · shadcn/ui · Framer Motion',
+    stack: 'React · Next.js · React Native · Expo · TypeScript · Tailwind CSS · shadcn/ui · Framer Motion',
     steps: ['Understand the need', 'Shape the experience', 'Ship the interface'],
   },
   {
@@ -228,9 +249,14 @@ export const journey: Milestone[] = [
     body: 'Converted Figma designs into reusable React components for the SeloraX dashboard and built internal tools that sped up the team.',
   },
   {
-    date: 'Jul 2026',
-    lead: 'Junior Full Stack Developer.',
-    body: 'Designing and building e-commerce website frontends and the SeloraX dashboard, and shipping the XCall chat interface and SeloraX EMS end-to-end—from UI to database. Delivered 300+ landing pages and 20+ e-commerce websites for businesses.',
+    date: 'May 2026',
+    lead: 'Frontend Developer.',
+    body: 'Designing and building e-commerce website frontends and the SeloraX dashboard. Delivered 300+ landing pages and 20+ e-commerce websites for businesses.',
+  },
+  {
+    date: 'Dec 2026',
+    lead: 'Full Stack Developer.',
+    body: 'Shipping the XCall chat interface and SeloraX EMS end-to-end—from UI to database—alongside dashboards and internal systems.',
   },
 ];
 
@@ -298,7 +324,7 @@ export const projects: Project[] = [
 ];
 
 export const stackRows = [
-  { kind: 'Frontend / Interfaces', title: 'React, Next.js App Router, TypeScript, Tailwind CSS' },
+  { kind: 'Frontend / Interfaces', title: 'React, Next.js App Router, React Native, Expo, TypeScript, Tailwind CSS' },
   { kind: 'Backend / Data', title: 'Node.js, Prisma, Drizzle, PostgreSQL, MySQL, MongoDB' },
   { kind: 'AI / Machine learning', title: 'Claude API, RAG, pgvector, Python, scikit-learn' },
 ];
@@ -317,7 +343,7 @@ export const interlude: Chapter[] = [
   {
     date: 'Today',
     title: 'Shipping across the stack.',
-    body: 'Junior Full Stack Developer delivering dashboards, an AI calling assistant’s interface and internal systems end-to-end.',
+    body: 'Full Stack Developer delivering dashboards, an AI calling assistant’s interface and internal systems end-to-end.',
   },
   {
     date: 'Next',

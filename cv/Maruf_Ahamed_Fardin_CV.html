@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Maruf Ahamed Fardin — CV</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 210mm; }
+  body {
+    font-family: 'Times New Roman', Times, serif;
+    color: #111;
+    font-size: 10.2pt;
+    line-height: 1.27;
+    padding: 14pt 37pt 0 37pt;
+  }
+  a { color: #1a56db; text-decoration: none; }
+  b { font-weight: bold; }
+  .head { display: flex; justify-content: space-between; align-items: flex-start; }
+  .head h1 { font-size: 25pt; line-height: 1.1; font-weight: bold; }
+  .head .role { font-size: 11pt; font-weight: bold; margin-top: 2pt; }
+  .head .right { text-align: right; padding-top: 10pt; }
+  .head .links a { font-size: 11pt; font-weight: bold; margin-left: 10pt; }
+  .head .right div + div { margin-top: 3pt; }
+  .head .contact b { font-size: 11pt; }
+  h2 {
+    font-size: 12.5pt; font-weight: bold;
+    border-bottom: 1.2pt solid #111;
+    padding-bottom: 1pt; margin: 5pt 0 2.5pt;
+  }
+  p.just { text-align: justify; }
+  .skills div { line-height: 1.32; }
+  .edu { display: flex; justify-content: space-between; }
+  .xp { position: relative; padding-left: 14pt; }
+  .xp::before { content: ''; position: absolute; left: 3.2pt; top: 6pt; bottom: 12pt; width: 0.8pt; background: #111; }
+  .job { position: relative; }
+  .job + .job { margin-top: 1pt; }
+  .job::before {
+    content: ''; position: absolute; left: -14pt; top: 3pt;
+    width: 6pt; height: 6pt; border-radius: 50%;
+    border: 0.8pt solid #111; background: #fff;
+  }
+  .job.now::before { background: #111; }
+  .row { display: flex; justify-content: space-between; gap: 10pt; }
+  .row i { font-style: italic; }
+  ul { padding-left: 19pt; }
+  ul li { text-align: justify; }
+  .proj { margin-bottom: 3pt; }
+  .proj .row a { font-size: 10pt; white-space: nowrap; }
+  .proj p { padding-left: 9pt; text-align: justify; }
+</style>
+</head>
+<body>
+
+<div class="head">
+  <div>
+    <h1>Maruf Ahamed Fardin</h1>
+    <div class="role">Full Stack Developer</div>
+    <div style="margin-top:3pt">Mirpur, Dhaka, Bangladesh</div>
+  </div>
+  <div class="right">
+    <div class="links">
+      <a href="https://github.com/maruf-ahamed-fardin">Github</a>
+      <a href="https://linkedin.com/in/maruf-ahamed-fardin">LinkedIn</a>
+      <a href="https://maruf-ahamed-fardin.vercel.app/">Portfolio</a>
+    </div>
+    <div class="contact"><b>Contact:</b> +880 1939 666 135</div>
+    <div class="contact"><b>Email:</b> <a href="mailto:marufahamedfardin20@gmail.com">marufahamedfardin20@gmail.com</a></div>
+  </div>
+</div>
+
+<h2>Objective</h2>
+<p class="just">Full Stack Developer who joined <b>SeloraX</b> as an apprentice and was <b>promoted three times in 13 months</b> to Full Stack Developer. Ships production features end-to-end with <b>React, Next.js, TypeScript and Prisma</b>, from company dashboards to the interface of an <b>AI calling assistant</b>, and builds <b>LLM, RAG, desktop and mobile</b> apps on the side.</p>
+
+<h2>Technical Skills</h2>
+<div class="skills">
+  <div><b>Frontend:</b> React.js, Next.js (App Router), TypeScript, JavaScript, Tailwind CSS, shadcn/ui, Radix UI, Framer Motion, HTML5, CSS3, Responsive Design, PWA, Zustand, TanStack Query, SWR, React Hook Form, Zod</div>
+  <div><b>Mobile &amp; Desktop:</b> React Native, Expo, Expo Router, EAS Build, Tauri</div>
+  <div><b>Backend:</b> Node.js, Express.js, Next.js Server Actions &amp; Route Handlers, REST API, Auth.js / NextAuth</div>
+  <div><b>Databases:</b> PostgreSQL, MySQL, SQLite, MongoDB, Prisma ORM, Drizzle ORM, pgvector</div>
+  <div><b>AI &amp; ML:</b> Claude API, Gemini Live, RAG &amp; vector search, embeddings, voice AI, Python, scikit-learn, pandas, Flask</div>
+  <div><b>Tools:</b> Git, GitHub, Vercel, Figma, Docker (basic), Recharts, Chart.js</div>
+  <div><b>Languages:</b> Bangla (native), English (conversational)</div>
+</div>
+
+<h2>Education</h2>
+<div class="edu"><span>BSc in CSE</span><span>2024–Present</span><span>Uttara University</span></div>
+
+<h2>Work Experience</h2>
+<div class="xp">
+  <div class="job now">
+    <div class="row"><span><b>Full Stack Developer, SeloraX</b> – <i>promoted from Frontend Developer</i></span><span>December 2026–Present</span></div>
+    <ul>
+      <li>Own features end-to-end on the <b>SeloraX dashboard</b>, from UI to database, with <b>React, Next.js and TypeScript</b></li>
+      <li>Developed the chat interface and dashboard for <b>XCall</b>, SeloraX's AI calling assistant (an <b>LLM agent</b> that runs calling campaigns from a single chat), and integrated it with the call and messaging system</li>
+      <li>Built <b>SeloraX EMS</b>, the company's employee management system covering staff records, attendance with shift-based late tracking, leave, payroll and QR employee cards across four user roles (<b>Next.js, Prisma</b>)</li>
+      <li>Built <b>Team Profile</b>, server-rendered staff profile cards backed by the company <b>MySQL</b> database, exposing only public fields to the browser</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="row"><span><b>Frontend Developer, SeloraX</b> – <i>promoted from Web Developer Intern</i></span><span>May 2026–November 2026</span></div>
+    <ul>
+      <li>Designed and built e-commerce website frontends and the frontend of the <b>SeloraX dashboard</b></li>
+      <li>Delivered <b>300+ landing pages</b> and <b>20+ e-commerce websites</b> for businesses</li>
+      <li>Collaborated with senior developers on API integration, bug fixes and code reviews</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="row"><span><b>Web Developer Intern, SeloraX</b> – <i>promoted from Frontend Developer Apprentice</i></span><span>January 2026–April 2026</span></div>
+    <ul>
+      <li>Converted <b>Figma</b> designs into reusable React components for the SeloraX dashboard and fixed production UI bugs</li>
+      <li>Built internal tools that sped up the team's manual data tasks</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="row"><span><b>Frontend Developer Apprentice, SeloraX</b></span><span>November 2025–December 2025</span></div>
+    <ul>
+      <li>Built responsive interfaces with <b>HTML, CSS, JavaScript and React</b> under the guidance of senior developers</li>
+    </ul>
+  </div>
+</div>
+
+<h2>Projects</h2>
+<div class="proj">
+  <div class="row"><span><b>Maya</b> – Voice-First AI Desktop Companion | <i>Tauri 2, Rust, Node.js, Gemini Live</i></span><a href="https://github.com/maruf-ahamed-fardin/Maya">GitHub</a></div>
+  <p>Desktop assistant for Windows, macOS and Linux with live voice calls, screen share, desktop automation and a Telegram remote; speaks Bangla, Banglish and English.</p>
+</div>
+<div class="proj">
+  <div class="row"><span><b>Folio</b> – Offline Office Suite | <i>React Native, Expo, TypeScript, PDF.js, JSZip</i></span><a href="https://github.com/maruf-ahamed-fardin/my-office">GitHub</a></div>
+  <p>Mobile app that opens Word, Excel, PowerPoint, PDF, code and archive files offline, with a photo-to-PDF scanner, format conversion and merging, a live formula engine and templates.</p>
+</div>
+<div class="proj">
+  <div class="row"><span><b>Alora</b> – AI Customer Assistant | <i>Next.js, TypeScript, Claude API, pgvector, Drizzle ORM</i></span><a href="https://github.com/maruf-ahamed-fardin/Alora">GitHub</a></div>
+  <p>Answers customer questions from a shop's own information and past replies using <b>RAG</b> with local embeddings; includes a retrieval evaluation script and tenant-isolation checks.</p>
+</div>
+<div class="proj">
+  <div class="row"><span><b>MessHub</b> – Mess &amp; Hostel Management | <i>Next.js 16, TypeScript, Prisma, Auth.js, Zod, PWA</i></span><span><a href="https://mess-hub-377.vercel.app/">Live</a> · <a href="https://github.com/maruf-ahamed-fardin/MessHub">GitHub</a></span></div>
+  <p>Full-stack platform for a shared mess or hostel: members, meals, bazar, expenses, settlements, duties and notices, installable as a PWA.</p>
+</div>
+
+<h2>Other Projects</h2>
+<p><b>TaleForge</b> (Next.js, FastAPI) · <b>TaskFlow Pro</b> (React Native, Expo Router) · <b>Cricket Predictor Pro</b> (Python, scikit-learn) · <b>Habit Tracker</b> (Next.js, PWA) · <b>BudgetBD</b> (Next.js, SQLite) · <b>Dr Nature</b> (Next.js) · <b>Talksy</b> (React, ZEGOCLOUD) · <b>ClimateHub</b> (weather PWA)</p>
+
+</body>
+</html>

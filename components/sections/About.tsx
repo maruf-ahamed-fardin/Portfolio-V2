@@ -24,7 +24,7 @@ export default function About() {
               I connect interfaces, data, and intelligence.
             </p>
             <p className="mt-5 max-w-[470px] text-sm leading-[1.75] text-mute">
-              Since November 2025, I’ve grown from apprentice to Junior Full Stack Developer at SeloraX—working across{' '}
+              Since November 2025, I’ve grown from apprentice to Full Stack Developer at SeloraX—working across{' '}
               <strong className="border-b border-ember/60 font-medium text-[#f0dfc8]">
                 the interface, the database, and the AI behind it.
               </strong>
